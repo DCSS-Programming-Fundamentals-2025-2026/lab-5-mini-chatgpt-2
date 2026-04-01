@@ -9,6 +9,11 @@ public class Vocabulary
     { 
         get { return _charToId.Count; } 
     }
+    
+    /* Unknown characters encode to id 0.
+       On decode this maps to the '\0' (NUL) character,
+       making a literal NUL in input indistinguishable from an unknown token.
+    */
 
     public const int UnkId = 0;
     public const char UnkChar = '\0'; 
